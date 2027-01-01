@@ -9,15 +9,15 @@
   "defers": 0,
   "every": "1d",
   "kind": "agent",
-  "last_end": "2026-12-31T15:21:28Z",
-  "last_start": "2026-12-31T15:21:16Z",
+  "last_end": "2027-01-01T18:55:03Z",
+  "last_start": "2027-01-01T18:54:53Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
   ],
   "next_try": null,
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
-  "run": "52989586390",
+  "run": "53183834780",
   "waiting": {}
  },
  "post": {
@@ -25,8 +25,8 @@
   "defers": 0,
   "every": "1h",
   "kind": "script",
-  "last_end": "2027-01-01T11:14:41Z",
-  "last_start": "2027-01-01T11:14:30Z",
+  "last_end": "2027-01-01T18:55:03Z",
+  "last_start": "2027-01-01T18:54:53Z",
   "last_status": "needs-setup",
   "missing": [
    "BLUESKY_HANDLE",
@@ -34,7 +34,7 @@
   ],
   "next_try": null,
   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
-  "run": "53130525382",
+  "run": "53183834780",
   "waiting": {}
  }
 }

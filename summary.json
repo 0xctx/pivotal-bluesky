@@ -3,8 +3,8 @@
   "draft": {
    "every": "1d",
    "kind": "agent",
-   "last_end": "2026-12-31T15:21:28Z",
-   "last_start": "2026-12-31T15:21:16Z",
+   "last_end": "2027-01-01T18:55:03Z",
+   "last_start": "2027-01-01T18:54:53Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
@@ -13,8 +13,8 @@
   "post": {
    "every": "1h",
    "kind": "script",
-   "last_end": "2027-01-01T11:14:41Z",
-   "last_start": "2027-01-01T11:14:30Z",
+   "last_end": "2027-01-01T18:55:03Z",
+   "last_start": "2027-01-01T18:54:53Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
@@ -231,8 +231,50 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-01T18:54:53Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "draft",
+   "leg": "draft-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "53183834780",
+   "start": "2027-01-01T18:54:53Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-01T18:54:53Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "post",
+   "leg": "post-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+   "review": null,
+   "rounds": null,
+   "run": "53183834780",
+   "start": "2027-01-01T18:54:53Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2027-01-01T11:14:41Z"
+ "updated": "2027-01-01T18:55:03Z"
 }
